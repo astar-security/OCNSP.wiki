@@ -1,11 +1,12 @@
 # Look for clear text communications
 
-## Passive discovery
+## Assessment
+### Passive discovery
 ```diff
 - Contribution needed
 ```
 
-## Active discovery
+### Active discovery
 Use Man in The Middle techniques to intercept internal traffic:
 * ARP poisoning
 * DHCP rogue server (try to answer before the real DHCP a push your IP as the gateway and/or DNS)
@@ -19,3 +20,14 @@ Best kown framework for wired MiTM are `ettercap` and `bettercap`:
 ```
 Type `help` to interactively see available modules. `arp.spoff on` and `any.proxy on` are a good beginning.  
 `set arp.spoof.internal true` and `set arp.spoof.target <IP_RANGE>` are useful. `<IP_RANGE>` is permissive with syntax: 10.1,2,3.1.1-254, 10.1.1.0/24, ... 
+
+## Loot and discovery
+### Password reuse
+Pretty straightforward:
+* SNMP communities can be reused to dump internal config (with metasploit\snmp_enum). `private` community can lead to configuration alteration for specific POC demonstration
+* telnet against network equipment
+* FTP password to steal data or upload malicious files
+* ...
+
+### Session token reuse
+It's not uncommon to observe simple HTTP communication. Most of the times, the session cookie can be manually set to impersonate the user session and access to its privileges on the Web app.
