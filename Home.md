@@ -8,6 +8,12 @@ https://www.owasp.org/index.php/Penetration_testing_methodologies
 ([OCNSS-PHYS-002](https://github.com/astar-security/cheat/wiki/OCNSS-PHYS-002)) Enumerate physical access of Layer 1  
 ...
 
+## Network Architecture
+
+## Protocols
+([OCNSS-PROT-001](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-001)) Look for clear listening services
+([OCNSS-PROT-002](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-002)) Look for clear text communications
+
 ## End point hardening
 ([OCNSS-EPS-001](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-001)) Review end point support encryption  
 ([OCNSS-EPS-002](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-002)) Test for BIOS/UEFI modification  
