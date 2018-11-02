@@ -27,3 +27,8 @@ Considering a reasonable occurrence of one lost/theft every two years for medium
 * Critical for roaming devices
 * High for local devices in a sensitive network (banking, defense, ...)
 * Medium for local devices in a usual network
+
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
