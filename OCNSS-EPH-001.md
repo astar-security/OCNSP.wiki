@@ -36,7 +36,7 @@ In modern distributions, the OS is not actually closed at shutdown and the hard 
 
 ## Loot and pivoting
 ### Windows
-1. Gather local and domain cached hashes with (https://github.com/Neohapsis/creddump7):
+* Gather local and domain cached hashes with (https://github.com/Neohapsis/creddump7):
 ```
 # ./pwdump.py (for local hashes)
 usage: ./pwdump.py <system hive> <SAM hive>
@@ -51,13 +51,12 @@ usage: ./cachedump.py <system hive> <security hive> <true(vista/7)/false(XP)>
 nharpsis:6b29dfa157face3f3d8db489aec5cc12:acme:acme.local
 god:25bd785b8ff1b7fa3a9b9e069a5e7de7:acme:acme.local
 ```
-1.1. Reuse local hashes through PTH technique with `psexec`, `crackmapexec`, ...  
- 
-1.2. Break the domain cached hashes with `john` or `hashcat`:
+  * Reuse local hashes through PTH technique with `psexec`, `crackmapexec`, ...   
+  * Break the domain cached hashes with `john` or `hashcat`:
 ```
 # john --format=mscash2 --wordlist=/usr/share/wordlists/rockyou.txt hashes
 ```
-2. Modify SAM with `chntpw` to create new admin user or modify existing ones (enable, disable, blank password)  
+* Modify SAM with `chntpw` to create new admin user or modify existing ones (enable, disable, blank password)  
 
 ## Criticality
 Considering a reasonable occurrence of one lost/theft every two years for medium sized enterprises, non encrypted devices criticality is defined as:
