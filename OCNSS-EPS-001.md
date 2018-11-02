@@ -12,15 +12,25 @@ Encryption should cover the entire Operating System and the data.
 
 ## Assessment
 ### Linux
-Contribution Needed
+```diff
+- Contribution needed
+```
 ### Windows
-Contribution Needed
+```diff
+- Contribution needed
+```
 ### Mac OS
-Contribution Needed
+```diff
+- Contribution needed
+```
 ### iOS
-Contribution Needed
+```diff
+- Contribution needed
+```
 ### Android
-Contribution Needed
+```diff
+- Contribution needed
+```
 
 ## Criticality
 Considering a reasonable occurrence of one lost/theft every two years for medium size enterprises, non encrypted devices criticality is defined as:
@@ -28,7 +38,3 @@ Considering a reasonable occurrence of one lost/theft every two years for medium
 * High for local devices in a sensitive network (banking, defense, ...)
 * Medium for local devices in a usual network
 
-```diff
-+ this will be highlighted in green
-- this will be highlighted in red
-```
