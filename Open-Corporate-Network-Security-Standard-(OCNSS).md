@@ -1,5 +1,5 @@
 Still better than us:  
-https://www.owasp.org/index.php/Penetration_testing_methodologies#Technical_Guide_to_Information_Security_Testing_and_Assessment_.28NIST800-115.29
+https://www.owasp.org/index.php/Penetration_testing_methodologies
 
 ## Physical security
 (OCNSS-PHYS-001) Review physical entrances of the buildings  
