@@ -27,6 +27,7 @@ Pretty straightforward:
 * SNMP communities can be reused to dump internal config (with metasploit\snmp_enum). `private` community can lead to configuration alteration for specific POC demonstration
 * telnet against network equipment
 * FTP password to steal data or upload malicious files
+* HTTP Basic auth without TLS to take over Web app
 * ...
 
 ### Session token reuse
