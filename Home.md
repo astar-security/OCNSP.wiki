@@ -8,7 +8,8 @@ https://www.owasp.org/index.php/Penetration_testing_methodologies
 ([OCNSS-PHYS-002](https://github.com/astar-security/cheat/wiki/OCNSS-PHYS-002)) Enumerate physical access of Layer 1  
 ...
 
-## End user security
+## End point security
+([OCNSS-EPS-001](https://github.com/astar-security/cheat/wiki/OCNSS-EPS-001)) Review end point support encryption 
 
 ## Permissions
 
