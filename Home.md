@@ -9,10 +9,12 @@ https://www.owasp.org/index.php/Penetration_testing_methodologies
 ...
 
 ## End point hardening
-([OCNSS-EPS-001](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-001)) Review end point support encryption 
-([OCNSS-EPS-002](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-002)) 
+([OCNSS-EPS-001](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-001)) Review end point support encryption  
+([OCNSS-EPS-002](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-002)) Test for BIOS/UEFI modification  
+([OCNSS-EPS-003](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-003)) Test for local Administrator reuse 
 
 ## Permissions
+([OCNSS-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-001)) Test for anonymous share access
 
 ## Data
 
