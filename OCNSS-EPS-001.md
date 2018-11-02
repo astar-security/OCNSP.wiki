@@ -23,7 +23,7 @@ Contribution Needed
 Contribution Needed
 
 ## Criticality
-Non encrypted devices criticality is defined as:
+Considering a reasonable occurrence of one lost/theft every two years for medium size enterprises, non encrypted devices criticality is defined as:
 * Critical for roaming devices
 * High for local devices in a sensitive network (banking, defense, ...)
 * Medium for local devices in a usual network
