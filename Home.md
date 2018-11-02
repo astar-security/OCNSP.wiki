@@ -11,8 +11,8 @@ https://www.owasp.org/index.php/Penetration_testing_methodologies
 ## Network Architecture
 
 ## Protocols
-([OCNSS-PROT-001](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-001)) Look for clear listening services
-([OCNSS-PROT-002](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-002)) Look for clear text communications
+([OCNSS-PROT-001](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-001)) Look for clear listening services  
+([OCNSS-PROT-002](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-002)) Look for clear text communications  
 
 ## End point hardening
 ([OCNSS-EPS-001](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-001)) Review end point support encryption  
