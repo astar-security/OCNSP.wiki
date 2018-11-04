@@ -64,6 +64,11 @@ Considering a reasonable occurrence of one lost/theft every two years for medium
 * High for local devices in a sensitive network (banking, defense, ...)
 * Medium for local devices in an usual network
 
+## Fix
+```diff
+- Contribution needed
+```
+
 ## Resources
 ```diff
 - Contribution needed
