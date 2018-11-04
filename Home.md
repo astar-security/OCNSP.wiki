@@ -1,4 +1,4 @@
-# Open Corporate Network Security Standard (OCNSS)
+# Open Corporate Network Security Project (OCNSP) Testing Guide v0.1
 
 Still better than us:  
 https://www.owasp.org/index.php/Penetration_testing_methodologies
