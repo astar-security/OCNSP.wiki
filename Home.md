@@ -4,6 +4,8 @@
 The security concept called _defence in depth_ postulates that each abstraction layer of the information system must have its own security measures since none of them, alone, is infallible
 
 ## Governance and anticipation
+([OCNSP-GVA-001](https://github.com/astar-security/cheat/wiki/OCNSP-GVA-001)) Test for backup policy  
+
 ## Overview and knowledge over the network and its events
 ## Physical network's exposure minimization and hardening
 ([OCNSS-PHYS-001](https://github.com/astar-security/cheat/wiki/OCNSS-PHYS-001)) Review physical entrances of the buildings  
