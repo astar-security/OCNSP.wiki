@@ -16,6 +16,7 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHHS-001](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-001)) Review end point support encryption  
 ([OCNSP-MHHS-002](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-002)) Test for BIOS/UEFI modification  
 ([OCNSP-MHHS-003](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-003)) Test for local Administrator reuse 
+
 ## Reduction of applications and services to the strict necessary
 
 ## Maintenance and hardening over applications and services
@@ -25,6 +26,9 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSS-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-001)) Test for anonymous share access
 
 ## User's awareness
+([OCNSP-UAWR-001](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-001)) Test for user vigilance over physical entrances
+
+
 ## Incident response capabilities
 
 
