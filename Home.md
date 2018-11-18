@@ -15,17 +15,26 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-PHYS-004](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-004)) Test access to sensitive assets  
 ([OCNSP-PHYS-005](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-005)) Test network access through outdoor equipment  
 ([OCNSP-PHYS-006](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-006)) Test WiFi security  
-([OCNSP-PHYS-007](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-007)) Test Network Access Control mechanisms           
+([OCNSP-PHYS-007](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-007)) Test Network Access Control mechanisms  
+([OCNSP-PHYS-008](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-008)) Test for interconnection security with Internet  
+([OCNSP-PHYS-009](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-009)) Test for interconnection security with remote agencies    
+([OCNSP-PHYS-010](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-010)) Test for interconnection security with partner networks  
 
 ## Maintenance and hardening over network equipment
 ([OCNSP-MHNT-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-001)) Test known vulnerabilties due to outdated firmware  
-([OCNSP-MHNT-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-002)) Test for default or predictable credentials    
+([OCNSP-MHNT-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-002)) Test for default or predictable credentials  
+([OCNSP-MHNT-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-003)) Test for high availability mechanisms  
+([OCNSP-MHNT-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-004)) Test for the presence of poor security network protocols  
+([OCNSP-MHNT-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-005)) 
 
 ## Reduction of access in the network to the strict necessary
-([OCNSP-RANT-001](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-001)) Test for network segmentation  
-([OCNSP-RANT-002](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-002)) Test access between the segments of the network  
-([OCNSP-RANT-003](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-003)) Test for the presence and configuration of a dedicated sysadmin/netadmin segment  
+([OCNSP-RANT-001](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-001)) Test for presence of network segmentation  
+([OCNSP-RANT-002](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-002)) Test access control between the segments of the network  
+([OCNSP-RANT-003](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-003)) Test for the presence and configuration of a dedicated sysadmin/netadmin subnet  
 ([OCNSP-RANT-004](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-004)) Test for the presence and configuration of one or more DMZ  
+([OCNSP-RANT-005](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-005)) Test for private/public Wifi segmentation with the main network  
+([OCNSP-RANT-006](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-006)) Test for the presence and configuration of VoIP networks  
+([OCNSP-RANT-007](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-007)) Test for SCADA/ICS segmentation with the main network     
 
 ## Maintenance and hardening over hardware and systems
 ([OCNSP-MHHS-001](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-001)) Review end point support encryption  
