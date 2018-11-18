@@ -45,8 +45,7 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHHS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-004)) Test for VoIP end points phones  
 ([OCNSP-MHHS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-005)) Test for OS hardening  
 ([OCNSP-MHHS-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-006)) Test known vulnerabilities due to outdated OS  
-([OCNSP-MHHS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-007)) Test known vulnerabilities due to outdated third party programs  
-([OCNSP-MHHS-008](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-008)) Test for default or predictable credentials  
+([OCNSP-MHHS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-007)) Test for default or predictable credentials  
 
 ## Reduction of applications and services to the strict necessary
 ([OCNSP-RMAS-001](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-001)) Check the unicity of service per server  
