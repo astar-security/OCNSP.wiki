@@ -42,14 +42,18 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHHS-003](https://github.com/astar-security/cheat/wiki/OCNSS-MHHS-003)) Test for local Administrator reuse  
 ([OCNSP-MHHS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-004)) Test for VoIP end points phones  
 ([OCNSP-MHHS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-005)) Test for OS hardening  
-([OCNSP-MHHS-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-006)) Test known vulnerabilties due to outdated OS  
-([OCNSP-MHHS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-007)) Test for default or predictable credentials  
+([OCNSP-MHHS-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-006)) Test known vulnerabilities due to outdated OS  
+([OCNSP-MHHS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-007)) Test known vulnerabilities due to outdated third party programs  
+([OCNSP-MHHS-008](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-008)) Test for default or predictable credentials  
 
 ## Reduction of applications and services to the strict necessary
+([OCNSP-RMAS-001](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-001)) Check the unicity of service per server  
+([OCNSP-RMAS-002](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-002)) Check for superfluous programs or services on workstations  
+([OCNSP-RMAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-003)) Check for superfluous programs or services on servers  
 
 ## Maintenance and hardening over applications and services
-([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-001)) Look for clear text listening services  
-([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-002)) Look for clear text communications  
+([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-001)) Look for services based on clear text protocols
+([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-002)) Look for encrypted protocol security
 ([OCNSP-MHAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications  
 ([OCNSP-MHAS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-004)) Test the Active Directory hardening  
 ([OCNSP-MHAS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-005)) Test the Databases hardening  
