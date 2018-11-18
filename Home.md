@@ -52,8 +52,8 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-RMAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-003)) Check for superfluous programs or services on servers  
 
 ## Maintenance and hardening over applications and services
-([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-001)) Look for services based on clear text protocols
-([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-002)) Look for encrypted protocol security
+([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-001)) Look for services based on clear text protocols  
+([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-002)) Look for encrypted protocol security  
 ([OCNSP-MHAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications  
 ([OCNSP-MHAS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-004)) Test the Active Directory hardening  
 ([OCNSP-MHAS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-005)) Test the Databases hardening  
