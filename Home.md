@@ -11,6 +11,11 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ## Reduction and protection of Physical network's surface exposure
 ([OCNSP-PHYS-001](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-001)) Review physical entrances of the buildings  
 ([OCNSP-PHYS-002](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-002)) Enumerate physical access of Layer 1  
+([OCNSP-PHYS-003](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-003)) Test access to server room and patch bay  
+([OCNSP-PHYS-004](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-004)) Test access to sensitive assets  
+([OCNSP-PHYS-005](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-005)) Test network access through outdoor equipment  
+([OCNSP-PHYS-006](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-006)) Test WiFi security  
+([OCNSP-PHYS-007](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-007)) Test Network Access Control mechanisms           
 
 ## Maintenance and hardening over network equipment
 ([OCNSP-MHNT-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-001)) Test known vulnerabilties due to outdated firmware  
@@ -63,10 +68,4 @@ The security concept called _defence in depth_ postulates that each abstraction 
 
 ## Incident response capabilities
   
-  
-  
-Still better than us:  
-https://www.owasp.org/index.php/Penetration_testing_methodologies
-
-![](https://imgs.xkcd.com/comics/standards.png)
 
