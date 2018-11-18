@@ -25,6 +25,8 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHHS-002](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-002)) Test for BIOS/UEFI modification  
 ([OCNSP-MHHS-003](https://github.com/astar-security/cheat/wiki/OCNSS-EPH-003)) Test for local Administrator reuse  
 ([OCNSP-MHHS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-004)) Test for VoIP end points phones  
+([OCNSP-MHHS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-005)) Test for OS hardening  
+
 
 ## Reduction of applications and services to the strict necessary
 
@@ -33,14 +35,17 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-002)) Look for clear text communications  
 ([OCNSP-MHAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications
 
-## Reduction of permissions to the strict necessary 
+## Reduction of permissions and access to the strict necessary 
 ([OCNSP-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-001)) Test for anonymous share access
+([OCNSP-PERM-002](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-002)) Ask if sensitive data are stored in Cloud
+
 
 ## User's awareness
 ([OCNSP-UAWR-001](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-001)) Test for user vigilance over physical entrances  
 ([OCNSP-UAWR-002](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-002)) Test for sensitive data leak through unsecured support  
 ([OCNSP-UAWR-003](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-003)) Test for unlocked active sessions  
 ([OCNSP-UAWR-004](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-004)) Test for vigilance about suspicious activity
+([OCNSP-UAWR-005](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-005)) Test for users'passwords resistance to bruteforce
 
 ## Incident response capabilities
   
