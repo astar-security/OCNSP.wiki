@@ -26,8 +26,10 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSS-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-001)) Test for anonymous share access
 
 ## User's awareness
-([OCNSP-UAWR-001](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-001)) Test for user vigilance over physical entrances
-([OCNSP-UAWR-002](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-002)) Test for sensitive data leak through unsecured support
+([OCNSP-UAWR-001](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-001)) Test for user vigilance over physical entrances  
+([OCNSP-UAWR-002](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-002)) Test for sensitive data leak through unsecured support  
+([OCNSP-UAWR-003](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-003)) Test for unlocked active sessions  
+([OCNSP-UAWR-004](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-004)) Test for vigilance about suspicious activity
 
 ## Incident response capabilities
   
