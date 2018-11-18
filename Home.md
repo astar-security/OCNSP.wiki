@@ -24,7 +24,7 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHNT-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-001)) Test known vulnerabilties due to outdated firmware  
 ([OCNSP-MHNT-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-002)) Test for default or predictable credentials  
 ([OCNSP-MHNT-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-003)) Test for high availability mechanisms  
-([OCNSP-MHNT-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-004)) Test of low layer protocols protection
+([OCNSP-MHNT-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-004)) Test of low layer protocols protection  
 ([OCNSP-MHNT-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-005)) Test for printers hardening  
 
 ## Reduction of access in the network to the strict necessary
