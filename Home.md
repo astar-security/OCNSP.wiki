@@ -36,18 +36,18 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ## Maintenance and hardening over applications and services
 ([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-001)) Look for clear text listening services  
 ([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-002)) Look for clear text communications  
-([OCNSP-MHAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications
+([OCNSP-MHAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications  
 ([OCNSP-MHAS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-004)) Test the Windows Domain hardening  
 ([OCNSP-MHAS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-005)) Test the Databases hardening  
 ([OCNSP-MHAS-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-006)) Test the Backup server hardening  
 ([OCNSP-MHAS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-007)) Test the Virtual Manager hardening  
 ([OCNSP-MHAS-008](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-008)) Test the VoIP server hardening  
 ([OCNSP-MHAS-009](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-009)) Test known vulnerabilties due to outdated technologies  
-([OCNSP-MHAS-010](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-010)) Test industrial IT control system (SCADA) 
+([OCNSP-MHAS-010](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-010)) Test industrial IT control system (SCADA)  
 ([OCNSP-MHAS-011](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-011)) Test for default or predictable credentials  
 
 
-## Reduction of permissions and access to the strict necessary 
+## Reduction of permissions/access to the strict necessary 
 ([OCNSP-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-001)) Test for anonymous share access  
 ([OCNSP-PERM-002](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-002)) Ask if sensitive data are stored in Cloud
 ([OCNSP-PERM-003](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-003)) Test for overprivileged user on workstations
@@ -58,7 +58,7 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-UAWR-001](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-001)) Test for user vigilance over physical entrances  
 ([OCNSP-UAWR-002](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-002)) Test for sensitive data leak through unsecured support  
 ([OCNSP-UAWR-003](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-003)) Test for unlocked active sessions  
-([OCNSP-UAWR-004](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-004)) Test for vigilance about suspicious activity
+([OCNSP-UAWR-004](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-004)) Test for vigilance about suspicious activity  
 ([OCNSP-UAWR-005](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-005)) Test for users'passwords resistance to bruteforce
 
 ## Incident response capabilities
