@@ -154,6 +154,11 @@ python MultiRelay.py -t <TARGET_IP> -u ALL
 responder -I eth0 -v                         // run it in another shell
 ```
 
+### Identify permissions of compromised accounts
+```diff
+- Contribution needed
+```
+
 ### Admin credentials grabbed
 Localize host where the credentials are valid:
 ```
