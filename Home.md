@@ -51,7 +51,7 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-001)) Look for clear text listening services  
 ([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-002)) Look for clear text communications  
 ([OCNSP-MHAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications  
-([OCNSP-MHAS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-004)) Test the Windows Domain hardening  
+([OCNSP-MHAS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-004)) Test the Active Directory hardening  
 ([OCNSP-MHAS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-005)) Test the Databases hardening  
 ([OCNSP-MHAS-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-006)) Test the Backup server hardening  
 ([OCNSP-MHAS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-007)) Test the Virtual Manager hardening  
