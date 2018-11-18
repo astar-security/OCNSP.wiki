@@ -1,0 +1,3 @@
+
+
+check solwarwind permission
