@@ -24,7 +24,7 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHNT-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-001)) Test known vulnerabilties due to outdated firmware  
 ([OCNSP-MHNT-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-002)) Test for default or predictable credentials  
 ([OCNSP-MHNT-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-003)) Test for high availability mechanisms  
-([OCNSP-MHNT-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-004)) Test for the presence of poor security network protocols  
+([OCNSP-MHNT-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-004)) Test of low layer protocols protection
 ([OCNSP-MHNT-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-005)) Test for printers hardening  
 
 ## Reduction of access in the network to the strict necessary
@@ -48,8 +48,8 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ## Reduction of applications and services to the strict necessary
 
 ## Maintenance and hardening over applications and services
-([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-001)) Look for clear text listening services  
-([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSS-PROT-002)) Look for clear text communications  
+([OCNSP-MHAS-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-001)) Look for clear text listening services  
+([OCNSP-MHAS-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-002)) Look for clear text communications  
 ([OCNSP-MHAS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications  
 ([OCNSP-MHAS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-004)) Test the Active Directory hardening  
 ([OCNSP-MHAS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-005)) Test the Databases hardening  
