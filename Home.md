@@ -38,3 +38,5 @@ The security concept called _defence in depth_ postulates that each abstraction 
 Still better than us:  
 https://www.owasp.org/index.php/Penetration_testing_methodologies
 
+![](https://imgs.xkcd.com/comics/standards.png)
+
