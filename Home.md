@@ -66,7 +66,9 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-MHAS-008](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-008)) Test the VoIP server hardening  
 ([OCNSP-MHAS-009](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-009)) Test known vulnerabilties due to outdated technologies  
 ([OCNSP-MHAS-010](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-010)) Test industrial IT control system (SCADA)  
-([OCNSP-MHAS-011](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-011)) Test for default or predictable credentials  
+([OCNSP-MHAS-011](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-011)) Test for mail server hardening  
+([OCNSP-MHAS-012](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-012)) Test for DNS server hardening  
+([OCNSP-MHAS-013](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-013)) Test for default or predictable credentials  
 
 
 ## Reduction of permissions/access to the strict necessary 
