@@ -177,7 +177,8 @@ meterpreter> creds_all
 
 
 ## Criticality
-
+Domain controller can be attacked from any enrolled host in the network. So a malicious employee or a machine compromised by a malware can access to it.  
+Every lack of security in the Active directory can lead to a full compromise of the entire network.
 
 ## Fix
 
