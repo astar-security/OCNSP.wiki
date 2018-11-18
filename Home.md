@@ -9,6 +9,9 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-GVAN-003](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-003)) Audit acceptance policy  
 
 ## Overview and knowledge over the network and its events
+([OCNSP-OKNE-001](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-001)) Audit network cartography  
+([OCNSP-OKNE-002](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-002)) Audit QoS/QoE capabilities  
+([OCNSP-OKNE-003](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-003)) Audit logging capabilities  
 
 ## Reduction and protection of Physical network's surface exposure
 ([OCNSP-PHYS-001](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-001)) Review physical entrances of the buildings  
@@ -81,5 +84,5 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-UAWR-005](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-005)) Test for users'passwords resistance to bruteforce
 
 ## Incident response capabilities
-  
-
+([OCNSP-IRCP-001](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-001)) Audit security alert capabilities  
+([OCNSP-IRCP-002](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-002)) Audit Incident response process    
