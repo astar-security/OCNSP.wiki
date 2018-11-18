@@ -62,10 +62,10 @@ The security concept called _defence in depth_ postulates that each abstraction 
 
 
 ## Reduction of permissions/access to the strict necessary 
-([OCNSP-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-001)) Test for anonymous share access  
-([OCNSP-PERM-002](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-002)) Ask if sensitive data are stored in Cloud  
-([OCNSP-PERM-003](https://github.com/astar-security/cheat/wiki/OCNSS-PERM-003)) Test for overprivileged user on workstations
-
+([OCNSP-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-001)) Test for anonymous share access  
+([OCNSP-PERM-002](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-002)) Ask if sensitive data are stored in Cloud  
+([OCNSP-PERM-003](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-003)) Test for overprivileged user on workstations
+([OCNSP-PERM-004](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-004)) Test users' privilege over sensitive shared folder
 
 
 ## User's awareness
