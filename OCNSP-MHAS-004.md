@@ -114,6 +114,11 @@ An empty hash looks (LM and NTLM) like:
 Administrator:500:aad3b435b51404eeaad3b435b51404ee:31d6cfe0d16ae931b73c59d7e0c089c0:::
 ```
 
+### Test for too permissive password policy
+```diff
+- Contribution needed
+```
+
 ## Loot and pivoting
 ### Localize weak point in the configuration
 The tool `bloodhound` allows to quickly discover weak point in the active directory infrastructure. Given the domain configuration with the active session, it can find the hosts where interesting users are currently logged (like service account). By compromising these hosts (using known vulnerability, local admin access or privilege escalation), it can be possible to extract passwords of privileged users and get, at the end, a domain admin right.  
