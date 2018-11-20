@@ -1,4 +1,5 @@
 # Test the Active Directory hardening
+Complete state of the art: https://github.com/infosecn1nja/AD-Attack-Defense  
 
 ## Scope
 Checks include:
