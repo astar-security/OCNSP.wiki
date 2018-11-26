@@ -1,4 +1,4 @@
-# Open Corporate Network Security Project (OCNSP) Testing Guide v0.1
+# Open Corporate Network Security Project (OCNSP) Testing Guide v0.2
 
 ### Defense in Depth approach
 The security concept called _defence in depth_ postulates that each abstraction layer of the information system (from human to RJ45) must have its own security measures since none of them, alone, is infallible
@@ -42,9 +42,9 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ([OCNSP-RANT-007](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-007)) Test for SCADA/ICS segmentation with the main network     
 
 ## Maintenance and hardening over hardware and systems
-([OCNSP-MHHS-001](https://github.com/astar-security/cheat/wiki/OCNSS-MHHS-001)) Review end point support encryption  
-([OCNSP-MHHS-002](https://github.com/astar-security/cheat/wiki/OCNSS-MHHS-002)) Test for BIOS/UEFI modification  
-([OCNSP-MHHS-003](https://github.com/astar-security/cheat/wiki/OCNSS-MHHS-003)) Test for local Administrator reuse  
+([OCNSP-MHHS-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-001)) Review end point support encryption  
+([OCNSP-MHHS-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-002)) Test for BIOS/UEFI modification  
+([OCNSP-MHHS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-003)) Test for local Administrator reuse  
 ([OCNSP-MHHS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-004)) Test for VoIP end points phones  
 ([OCNSP-MHHS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-005)) Test for OS hardening  
 ([OCNSP-MHHS-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-006)) Test known vulnerabilities due to outdated OS  
