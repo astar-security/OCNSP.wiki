@@ -187,6 +187,9 @@ meterpreter> load kiwi                                           // from a meter
 meterpreter> creds_all
 ```
 * extract saved passwords using `laZagne`
+* extract browser entire profile and reinject it in another instance under your control to browse as the victim (with its cookies, passwords, ...)  
+https://support.mozilla.org/en-US/kb/back-and-restore-information-firefox-profiles
+https://hellboundbloggers.com/backup-restore-google-chrome-profile/50609/
 * extract local hashes with `metasploit hashdump`, `metasploit smart_hashdump` or `pwdump`
 
 
