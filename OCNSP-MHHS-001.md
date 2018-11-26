@@ -57,7 +57,7 @@ god:25bd785b8ff1b7fa3a9b9e069a5e7de7:acme:acme.local
 # john --format=mscash2 --wordlist=/usr/share/wordlists/rockyou.txt hashes
 ```
 * Modify SAM with `chntpw` to create new admin user or modify existing ones (enable, disable, blank password)  
-* Extract browser entire profile and reinject it in another instance under your control to browse as the victim (with its cookies, passwords, ...)
+* Extract browser entire profile and reinject it in another instance under your control to browse as the victim (with its cookies, passwords, ...)  
 https://support.mozilla.org/en-US/kb/back-and-restore-information-firefox-profiles  
 https://hellboundbloggers.com/backup-restore-google-chrome-profile/50609/  
 
