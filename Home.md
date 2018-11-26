@@ -1,7 +1,7 @@
 # Open Corporate Network Security Project (OCNSP) Testing Guide v0.2
 
 ### Defense in Depth approach
-The security concept called _defence in depth_ postulates that each abstraction layer of the information system (from human to RJ45) must have its own security measures since none of them, alone, is infallible
+The security concept called _defense in depth_ postulates that each abstraction layer of the information system (from human to RJ45) must have its own security measures since none of them, alone, is infallible
 
 ## Governance and anticipation
 ([OCNSP-GVAN-001](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-001)) Audit backup policy  
