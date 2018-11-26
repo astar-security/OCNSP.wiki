@@ -88,3 +88,4 @@ The security concept called _defence in depth_ postulates that each abstraction 
 ## Incident response capabilities
 ([OCNSP-IRCP-001](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-001)) Audit security alert capabilities  
 ([OCNSP-IRCP-002](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-002)) Audit Incident response process    
+([OCNSP-IRCP-003](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-003)) Audit restore process and capabilities  
