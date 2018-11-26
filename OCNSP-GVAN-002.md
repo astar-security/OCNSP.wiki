@@ -9,4 +9,4 @@ The update policy must contain:
 The update process should mention:
 * Trusted source for download the update
 * Deployment environnement description (pre-production server, sample of hosts for testing side effect, ...)
-* Reboot the host or the service after updating
+* Reboot the host or the service after updating if the core is updated
