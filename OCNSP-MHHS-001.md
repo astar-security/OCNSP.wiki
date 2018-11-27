@@ -60,6 +60,10 @@ god:25bd785b8ff1b7fa3a9b9e069a5e7de7:acme:acme.local
 * Extract browser entire profile and reinject it in another instance under your control to browse as the victim (with its cookies, passwords, ...)  
 https://support.mozilla.org/en-US/kb/back-and-restore-information-firefox-profiles  
 https://hellboundbloggers.com/backup-restore-google-chrome-profile/50609/  
+* Extract saved Wifi passphrase
+``` diff
+- Contribution needed
+```
 
 
 ## Criticality
