@@ -127,7 +127,11 @@ The tool `bloodhound` allows to quickly discover weak point in the active direct
 Domain configuration can be extracted in the good format using `https://github.com/fox-it/BloodHound.py`.  
 ```
 python bloodhound.py -u <USERNAME> -p <PASSWORD> -d <DOMAIN_NAME> -dc <DOMAIN_CONTROLLER_HOSTNAME>
+neo4j start
+bloodhound
 ```
+  
+The `carto` and `scanner` commands of `PingCastle` allow visual analysis of weak point.  
   
 ### RID cycling attack
 Without the actual name of the users, you can try bruteforce based on RID guessing (https://github.com/trustedsec/ridenum)  
