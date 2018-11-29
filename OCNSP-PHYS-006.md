@@ -9,3 +9,22 @@ The common Wifi flaws are:
 - Radius certificate not checked for Wifi Enterprise
 - WPS enabled
 - ...
+
+## Assessment
+### Wifi discovery
+Disable tools which can badly interact:
+```
+airmon-ng check kill
+```
+Activate Wifi monitoring:
+```
+airmon-ng start wlan0
+```
+List available networks:
+```
+airodump-ng -a -M -W wlan0mon
+```
+Capture handshake:
+```
+wifi airodump-ng -a -M -W -c <CHANNEL_NUMBER> -w <OUTPUT_FILE> wlan0mon
+```
