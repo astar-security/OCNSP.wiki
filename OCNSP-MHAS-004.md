@@ -66,7 +66,6 @@ ntdsutil: quit
 Then create table from this file:
 ```
 esedbexport -m tables <PATH_TO_NTDS.dit>
-python dsusers.py ~/ntds.export/datatable.3  ~/ntds.export/link_table.4 ~/TEMP  --passwordhashes --passwordhistory --lmoutfile LM.out --ntoutfile NT.out --pwdformat john --syshive ~/SYSTEM
 ```
 The tool `BTA` is specifically designed to audit the informations inside the NTDS.dit file:
 ```
