@@ -1,5 +1,11 @@
 # Test for users'passwords resistance to bruteforce
 
+## Scope
+Tests users'passwords on:
+- Windows Domain
+- Web applications
+- ...
+
 ## Assessment
 
 ### From the user list
