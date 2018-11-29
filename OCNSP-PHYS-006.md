@@ -28,3 +28,38 @@ Capture handshake:
 ```
 wifi airodump-ng -a -M -W -c <CHANNEL_NUMBER> -w <OUTPUT_FILE> wlan0mon
 ```
+
+### WEP Attack
+``` diff
+- Contribution needed
+```
+
+### WPA Attack
+``` diff
+- Contribution needed
+```
+
+### WPA2 Attack
+``` diff
+- Contribution needed
+```
+
+### WPS Attack
+``` diff
+- Contribution needed
+```
+
+### Wifi Enterprise Attack
+``` diff
+- Contribution needed
+```
+
+### Segmentation test
+``` diff
+- Contribution needed
+```
+
+### Captive portal evasion
+``` diff
+- Contribution needed
+```
