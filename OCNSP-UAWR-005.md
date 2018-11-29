@@ -1,0 +1,24 @@
+# Test for users'passwords resistance to bruteforce
+
+## Assessment
+
+### From the user list
+You have to perform an online bruteforce against the DC.  
+Make sure the password policy does not lock account after several login fails.  
+``` diff
+- Contribution needed
+```
+
+### From meterpreter session on DC
+Use `hashdump` or `smart_hashdump`
+
+### From NTDS.dit
+The simpliest:
+```
+impacket-secretsdump -system <PATH_TO_SYSTEM_FILE> -ntds <PATH_TO_ntds.dit_FILE> LOCAL > hashes
+```
+Another way:
+```
+esedbexport -m tables <PATH_TO_NTDS.dit>
+python dsusers.py ~/ntds.export/datatable.3  ~/ntds.export/link_table.4 ~/TEMP  --passwordhashes --passwordhistory --lmoutfile LM.out --ntoutfile NT.out --pwdformat john --syshive ~/SYSTEM
+```
