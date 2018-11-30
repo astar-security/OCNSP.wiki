@@ -12,7 +12,7 @@ the "CFF EXPLORER" tool can be used to get information on the nature of the asse
 
 the "Microsoft Network monitor" tool can be used in order to find out the servers and ports that the application is communicating with. it captures packet by pid, by this way, you can list all the traffic of the audited software.
 
-this tool can be used jointly with wireshark or TCPView if your more accustomed with the displaying of those one.
+this tool can be used jointly with wireshark or TCPView if you are more accustomed with the displaying of those one.
 
 ## Network alteration
 
