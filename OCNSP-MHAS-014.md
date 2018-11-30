@@ -30,7 +30,7 @@ That way, it is possible to control for sensitives informations stored in :
 
 ## Inspecting process memory
 
-'Process Hacker' is used to inspect a process at runtime, it is possible to recover connection string or secret information in memory using it. 
+'Process Hacker' is used to inspect a process at runtime, it is possible to recover connection string or sensitive information in memory using it. 
 
 ## Decompiler and code analysis
 ```diff
