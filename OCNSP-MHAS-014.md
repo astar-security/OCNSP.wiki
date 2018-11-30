@@ -27,6 +27,10 @@ That way, it is possible to control :
 - log files
 - stored secrets information in registry or file
 
+## Inspecting process memory
+
+'Process Hacker' is used to inspect a process at runtime, it is possible to recover connection string or secret information in memory using it. 
+
 ## Decompiler and code analysis
 ```diff
 - Contribution needed
@@ -43,5 +47,6 @@ That way, it is possible to control :
 - Echo Mirage
 - Process Monitor
 - regshot https://sourceforge.net/projects/regshot/
+- Process Hacker: https://sourceforge.net/projects/processhacker/
 
 
