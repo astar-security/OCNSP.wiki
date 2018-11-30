@@ -1,6 +1,40 @@
-# Audit Thick Client
+# Audit Thick Clients
 
 ## Scope
 ```diff
 - Contribution needed
 ```
+## Informations gathering
+
+- the "CFF EXPLORER" tool can be used to get information on the nature of the assembly especially the language used. This tool allows you to read the headers, the metadata, the included resources and more.
+
+## Network analysis
+
+the "Microsoft Network monitor" tool can be used in order to find out the servers and ports that the application is communicating with. it captures packet by pid, by this way, you can list all the traffic of the audited software.
+
+this tool can be used jointly with wireshark or TCPView if your more accustomed with the displaying of those one.
+
+## Network alteration
+
+BurpSuite can be used if the traffic use HTTP(S) protocol, however, if the software use a multiport and multi server communications with non-http protocols, it won't be the easiest choice.
+For those cases 'Echo Mirage' will be handier. it can inject a custom DLL into a process memory, this one is responsable for network low layer access, it will redirect traffic to 'Echo mirage'. This way, it is possible to intercept/alter/log on every inbound or outbound traffic. (like burp would do)
+
+## Files and registry being accessed
+
+In order to get an exhaustive view of file system interaction between the software and the OS (including smb remote share)  'Process Monitor' from 'Sysinternals suite' can be used. In fact, this tools is an all in one swiss knife because it also list every TCP interactions and every registry access.
+That way, it is possible to control : 
+- configuration files
+- log files
+- stored secrets information in registry or file
+
+
+
+
+## Tools links
+- CFF EXPLORER : http://www.ntcore.com/exsuite.php
+- Microsoft Network monitor : https://www.microsoft.com/en-us/download/4865
+- Echo Mirage
+- Process Monitor
+- regshot https://sourceforge.net/projects/regshot/
+
+
