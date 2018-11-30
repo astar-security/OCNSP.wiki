@@ -69,6 +69,7 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-MHAS-011](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-011)) Test for e-mail server hardening  
 ([OCNSP-MHAS-012](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-012)) Test for DNS server hardening  
 ([OCNSP-MHAS-013](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-013)) Test for default or predictable credentials  
+([OCNSP-MHAS-014](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-014)) Test for thick clients
 
 
 ## Reduction of permissions/access to the strict necessary 
