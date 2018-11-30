@@ -1,4 +1,4 @@
-#  Look for services based on clear text protocols
+#  Look for services based on weak protocols
 
 ## Assessment
 ### Passive discovery
