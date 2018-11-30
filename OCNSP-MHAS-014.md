@@ -31,6 +31,9 @@ That way, it is possible to control :
 
 'Process Hacker' is used to inspect a process at runtime, it is possible to recover connection string or secret information in memory using it. 
 
+## Logging
+If the application is logging on a remote server or a share, it may be possible to poison the log sending false data (a minimalist test would be to change the OS date and time on the client in order to poison timestamp of the log) 
+
 ## Decompiler and code analysis
 ```diff
 - Contribution needed
