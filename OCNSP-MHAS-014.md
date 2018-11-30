@@ -6,7 +6,7 @@
 ```
 ## Informations gathering
 
-- the "CFF EXPLORER" tool can be used to get information on the nature of the assembly especially the language used. This tool allows you to read the headers, the metadata, the included resources and more.
+the "CFF EXPLORER" tool can be used to get information on the nature of the assembly especially the language used. This tool allows you to read the headers, the metadata, the included resources and more.
 
 ## Network analysis
 
