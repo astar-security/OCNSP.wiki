@@ -27,8 +27,15 @@ That way, it is possible to control :
 - log files
 - stored secrets information in registry or file
 
+## Decompiler and code analysis
+```diff
+- Contribution needed
+```
 
-
+## Binary alteration
+```diff
+- Contribution needed
+```
 
 ## Tools links
 - CFF EXPLORER : http://www.ntcore.com/exsuite.php
