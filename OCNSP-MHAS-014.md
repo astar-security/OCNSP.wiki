@@ -22,17 +22,15 @@ For those cases 'Echo Mirage' will be handier. it can inject a custom DLL into a
 ## Files and registry being accessed
 
 In order to get an exhaustive view of file system interaction between the software and the OS (including smb remote share)  'Process Monitor' from 'Sysinternals suite' can be used. In fact, this tools is an all in one swiss knife because it also list every TCP interactions and every registry access.
-That way, it is possible to control : 
+That way, it is possible to control for sensitives informations stored in : 
 - configuration files
 - log files
-- stored secrets information in registry or file
+- registry
+- other file used by the software
 
 ## Inspecting process memory
 
 'Process Hacker' is used to inspect a process at runtime, it is possible to recover connection string or secret information in memory using it. 
-
-## Logging
-If the application is logging on a remote server or a share, it may be possible to poison the log sending false data (a minimalist test would be to change the OS date and time on the client in order to poison timestamp of the log) 
 
 ## Decompiler and code analysis
 ```diff
@@ -43,6 +41,13 @@ If the application is logging on a remote server or a share, it may be possible 
 ```diff
 - Contribution needed
 ```
+## Logging
+
+If the application is logging on a remote server or a share, it may be possible to poison the log sending false data (a minimalist test would be to change the OS date and time on the client in order to poison timestamp of the log) 
+
+## Unsigned code
+
+It is essential for a company to sign their applications to ensure the integrity and reputation of the application. When an application is digitally signed, it ensures that the application cannot be tampered with. To make sure that the assembly is signed by developers. We can use 'Sigcheck.exe' from 'Sysinternals' suite of tools to check this.
 
 ## Tools links
 - CFF EXPLORER : http://www.ntcore.com/exsuite.php
@@ -51,5 +56,6 @@ If the application is logging on a remote server or a share, it may be possible 
 - Process Monitor
 - regshot https://sourceforge.net/projects/regshot/
 - Process Hacker: https://sourceforge.net/projects/processhacker/
+- Sigcheck.exe
 
 
