@@ -130,7 +130,8 @@ python bloodhound.py -u <USERNAME> -p <PASSWORD> -d <DOMAIN_NAME> -dc <DOMAIN_CO
 neo4j start
 bloodhound
 ```
-  
+See a methodology: https://www.ernw.de/download/BloodHoundWorkshop/ERNW_DogWhispererHandbook.pdf  
+    
 The `carto` and `scanner` commands of `PingCastle` allow visual analysis of weak point.  
   
 ### RID cycling attack
