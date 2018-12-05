@@ -115,8 +115,9 @@ Administrator:500:aad3b435b51404eeaad3b435b51404ee:31d6cfe0d16ae931b73c59d7e0c08
 ```
 
 ### Test for too permissive password policy
-```diff
-- Contribution needed
+```
+service mongodb start
+btaimport -C ::mabase <PATH_TO_NTDS>
 ```
 
 ## Loot and pivoting
