@@ -7,11 +7,14 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-GVAN-001](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-001)) Audit backup policy  
 ([OCNSP-GVAN-002](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-002)) Audit update policy  
 ([OCNSP-GVAN-003](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-003)) Audit acceptance policy  
+([OCNSP-GVAN-004](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-004)) Audit Incident response process    
 
 ## Overview and knowledge over the network and its events
 ([OCNSP-OKNE-001](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-001)) Audit network cartography  
 ([OCNSP-OKNE-002](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-002)) Audit QoS/QoE capabilities  
 ([OCNSP-OKNE-003](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-003)) Audit logging capabilities  
+([OCNSP-OKNE-004](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-004)) Audit security alert capabilities  
+([OCNSP-OKNE-005](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-005)) Audit restore process and capabilities  
 
 ## Reduction and protection of Physical network's surface exposure
 ([OCNSP-PHYS-001](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-001)) Review physical entrances of the buildings  
@@ -76,7 +79,7 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-001)) Test for anonymous share access  
 ([OCNSP-PERM-002](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-002)) Ask if sensitive data are stored in Cloud  
 ([OCNSP-PERM-003](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-003)) Test for overprivileged user on workstations  
-([OCNSP-PERM-004](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-004)) Test users' privilege over sensitive shared folder  
+([OCNSP-PERM-004](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-004)) Test users' privilege over sensitive shared folders  
 
 
 ## User's awareness
@@ -85,8 +88,3 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-UAWR-003](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-003)) Test for unlocked active sessions  
 ([OCNSP-UAWR-004](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-004)) Test for vigilance about suspicious activity  
 ([OCNSP-UAWR-005](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-005)) Test for users'passwords resistance to bruteforce
-
-## Incident response capabilities
-([OCNSP-IRCP-001](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-001)) Audit security alert capabilities  
-([OCNSP-IRCP-002](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-002)) Audit Incident response process    
-([OCNSP-IRCP-003](https://github.com/astar-security/cheat/wiki/OCNSP-IRCP-003)) Audit restore process and capabilities  
