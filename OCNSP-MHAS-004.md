@@ -1,5 +1,7 @@
 # Test the Active Directory hardening
-Complete state of the art: https://github.com/infosecn1nja/AD-Attack-Defense  
+Complete state of the art:  
+https://github.com/infosecn1nja/AD-Attack-Defense  
+https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Active%20Directory%20Attack.md  
 
 ## Scope
 Checks include:
