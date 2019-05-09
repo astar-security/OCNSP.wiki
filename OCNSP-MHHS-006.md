@@ -17,6 +17,18 @@ The following observation are commonly true:
 ### Linux/BSD family
 OS can also be fingerprinted according to the exposed services when they are packaged.  
 The websites pkgs.org allows to know the version of each package for Linux distribution.  
+Some examples:
+* Debian 7: httpd 2.2.22, OpenSSH 6.6p1, Tomcat 6.0.45/7.0.28/7.0.56/
+* Debian 8: httpd 2.4.10, OpenSSH 6.7p1, Tomcat 7.0.56/8.0.14
+* Debian 9: httpd 2.4.25, OpenSSH 7.4p1, Tomcat 8.5.14
+* Debian 10: httpd 2.4.38, OpenSSH 7.9p1, Tomcat 9.0.16
+* Ubuntu 12.04: httpd 2.2.22, OpenSSH 5.9p1,, Tomcat 6.0.35/7.0.26
+* Ubuntu 14.04 LTS: httpd 2.4.7, OpenSSH 6.6p1, Tomcat 6.0.39/7.0.52
+* Ubuntu 16.04 LTS: httpd 2.4.18, OpenSSH 7.2p1, Tomcat 7.0.68/8.0.32
+* Ubuntu 18.04 LTS: httpd 2.4.29, OpenSSH 7.6p1, Tomcat 8.5.30/9.0.16
+* CentOS/RHEL 5: httpd 2.2.3, OpenSSH 4.3
+* CentOS/RHEL 6: httpd 2.2.15, OpenSSH 5.3p1, Tomcat 6.0.24
+* CentOS/RHEL 7: httpd 2.4.6, OpenSSH 7.4p1, Tomcat 7.0.76
 
 ### Windows family
 The Windows version can be deduced from the IIS version installed: 
@@ -29,7 +41,7 @@ The Windows version can be deduced from the IIS version installed:
 * IIS 10.0: Windows Server 2016 and Windows 10
   
 When the version of IIS is not disclosed, sometimes it can be deduced from the SSL/TLS support (if the default setting are not customized):
-* IIS 5.0: TLS 1.0 - SSL 3.0 - SSL 2.0 (Cipher support RC4, RC2, EXP-RC4, EXP-RC2, DES, 3DES)
+* IIS 5.0: TLS 1.0 - SSL 3.0 - SSL 2.0 (support RC4, RC2, EXP-RC4, EXP-RC2, DES)
 * IIS 6.0: TLS 1.0 - SSL 3.0 - SSL 2.0 
 * IIS 7.0: TLS 1.0 - SSL 3.0 - SSL 2.0 
 * IIS 7.5: TLS 1.0 - SSL 3.0 - SSL 2.0
