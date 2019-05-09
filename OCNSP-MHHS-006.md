@@ -48,3 +48,16 @@ When the version of IIS is not disclosed, sometimes it can be deduced from the S
 * IIS 8.0: TLS 1.2 - TLS 1.1 - TLS 1.0 - SSL 3.0
 * IIS 8.5: TLS 1.2 - TLS 1.1 - TLS 1.0 - SSL 3.0
 * IIS 10.0: TLS 1.2 - TLS 1.1 - TLS 1.0
+
+## Exploit
+The vulnerabilities can be deduced from the fingerprinted version through vulners.com:  
+```
+#Find the CVE related to a specific CPE:
+https://vulners.com/api/v3/search/lucene?query=type:cve%20AND%20cpe:%22cpe:/a:nginx:nginx:0.6.12%22
+
+#Find the Linux distribution bulletin to know if a packaged version in affected by a given CVE:
+https://vulners.com/api/v3/search/lucene?query=type:ubuntu%20AND%20cvelist:%22CVE-2017-9798%22
+
+#Find the exploit available for a given CVE:
+https://vulners.com/api/v3/search/lucene?query=cvelist:%22CVE-2016-1551%22%20AND%20bulletinFamily:exploit&size=10
+```
