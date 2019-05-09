@@ -10,9 +10,10 @@
 ### OS familiy
 OS family can be fingerprinted based on the TCP/IP stack implementation.  
 The following observation are commonly true:  
-* Windows: ttl: 128
-* Linux: ttl: 64
-* BSD: ttl 256
+* Windows: ttl: 128 - id: incremental - winsize: (8192/IIS-7.0->8.5 65392/IIS-10.0)
+* Linux: ttl: 64 - winsize: (14600/29600)
+* BSD: ttl: 64 - winsize: (65535/FreeBSD 16384/OpenBSD)
+* Cisco: ttl: 256 - winsize: 4128
 
 ### Linux/BSD family
 OS can also be fingerprinted according to the exposed services when they are packaged.  
