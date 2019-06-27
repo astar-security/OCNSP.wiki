@@ -6,7 +6,7 @@ Tests users'passwords on:
 - Web applications
 - ...
 
-## Assessment
+## Extraction
 
 ### From the user list
 You have to perform an online bruteforce against the DC.  
@@ -29,3 +29,10 @@ esedbexport -m tables <PATH_TO_NTDS.dit>
 python dsusers.py ~/ntds.export/datatable.3  ~/ntds.export/link_table.4 ~/TEMP  --passwordhashes --passwordhistory --lmoutfile LM.out --ntoutfile NT.out --pwdformat john --syshive ~/SYSTEM
 ```
 31d6cfe0d16ae931b73c59d7e0c089c0 is a blank NT hash. aad3b435b51404eeaad3b435b51404ee is a blank LM hash.
+
+## Assessment
+### john the ripper
+```
+john --format=nt --fork=8 (--wordlist=<WORDLIST>) <HASHES_FILE>
+john --format=lm --fork=8 (--wordlist=<WORDLIST>) <HASHES_FILE>
+```
