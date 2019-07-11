@@ -3,6 +3,13 @@
 ### Defense in Depth approach
 The security concept called _defense in depth_ postulates that each abstraction layer of the information system (from human to RJ45) must have its own security measures since none of them, alone, is infallible
 
+## Knowledge: Cartography over the network and its events
+([OCNSP-CART-001](https://github.com/astar-security/cheat/wiki/OCNSP-CART-001)) Audit network cartography  
+([OCNSP-CART-002](https://github.com/astar-security/cheat/wiki/OCNSP-CART-002)) Audit QoS/QoE capabilities  
+([OCNSP-CART-003](https://github.com/astar-security/cheat/wiki/OCNSP-CART-003)) Audit logging capabilities  
+([OCNSP-CART-004](https://github.com/astar-security/cheat/wiki/OCNSP-CART-004)) Audit security alert capabilities  
+([OCNSP-CART-005](https://github.com/astar-security/cheat/wiki/OCNSP-CART-005)) Audit restore process and capabilities  
+
 ## Anticipation: Policies, Procedures & Awareness
 ([OCNSP-PPAW-001](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-001)) Audit backup policy  
 ([OCNSP-PPAW-002](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-002)) Audit update policy  
@@ -13,13 +20,6 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-PPAW-007](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-007)) Test for unlocked active sessions  
 ([OCNSP-PPAW-008](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-008)) Test for vigilance about suspicious activity  
 ([OCNSP-PPAW-009](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-009)) Test for users'passwords resistance to bruteforce  
-
-## Knowledge: Cartography over the network and its events
-([OCNSP-OKNE-001](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-001)) Audit network cartography  
-([OCNSP-OKNE-002](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-002)) Audit QoS/QoE capabilities  
-([OCNSP-OKNE-003](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-003)) Audit logging capabilities  
-([OCNSP-OKNE-004](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-004)) Audit security alert capabilities  
-([OCNSP-OKNE-005](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-005)) Audit restore process and capabilities  
 
 ## Physical protection
 ([OCNSP-PHYS-001](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-001)) Review physical entrances of the buildings  
