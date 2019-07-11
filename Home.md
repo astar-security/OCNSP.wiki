@@ -4,15 +4,15 @@
 The security concept called _defense in depth_ postulates that each abstraction layer of the information system (from human to RJ45) must have its own security measures since none of them, alone, is infallible
 
 ## Anticipation: Policies, Procedures & Awareness
-([OCNSP-GVAN-001](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-001)) Audit backup policy  
-([OCNSP-GVAN-002](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-002)) Audit update policy  
-([OCNSP-GVAN-003](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-003)) Audit acceptance policy  
-([OCNSP-GVAN-004](https://github.com/astar-security/cheat/wiki/OCNSP-GVAN-004)) Audit Incident response process    
-([OCNSP-UAWR-001](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-001)) Test for user vigilance over physical entrances  
-([OCNSP-UAWR-002](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-002)) Test for sensitive data leak through unsecured support  
-([OCNSP-UAWR-003](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-003)) Test for unlocked active sessions  
-([OCNSP-UAWR-004](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-004)) Test for vigilance about suspicious activity  
-([OCNSP-UAWR-005](https://github.com/astar-security/cheat/wiki/OCNSP-UAWR-005)) Test for users'passwords resistance to bruteforce  
+([OCNSP-PPAW-001](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-001)) Audit backup policy  
+([OCNSP-PPAW-002](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-002)) Audit update policy  
+([OCNSP-PPAW-003](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-003)) Audit acceptance policy  
+([OCNSP-PPAW-004](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-004)) Audit Incident response process    
+([OCNSP-PPAW-005](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-005)) Test for user vigilance over physical entrances  
+([OCNSP-PPAW-006](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-006)) Test for sensitive data leak through unsecured support  
+([OCNSP-PPAW-007](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-007)) Test for unlocked active sessions  
+([OCNSP-PPAW-008](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-008)) Test for vigilance about suspicious activity  
+([OCNSP-PPAW-009](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-009)) Test for users'passwords resistance to bruteforce  
 
 ## Knowledge: Cartography over the network and its events
 ([OCNSP-OKNE-001](https://github.com/astar-security/cheat/wiki/OCNSP-OKNE-001)) Audit network cartography  
