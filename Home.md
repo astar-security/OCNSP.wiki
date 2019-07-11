@@ -34,18 +34,18 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-PHYS-010](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-010)) Test for interconnection security with partner networks  
 
 ## Network security
-([OCNSP-MHNT-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-001)) Test known vulnerabilties due to outdated firmware  
-([OCNSP-MHNT-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-002)) Test for default or predictable credentials  
-([OCNSP-MHNT-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-003)) Test for high availability mechanisms  
-([OCNSP-MHNT-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-004)) Test of low layer protocols protection  
-([OCNSP-MHNT-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHNT-005)) Test for printers hardening  
-([OCNSP-RANT-001](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-001)) Test for presence of network segmentation  
-([OCNSP-RANT-002](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-002)) Test access control between the segments of the network  
-([OCNSP-RANT-003](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-003)) Test for the presence and configuration of a dedicated sysadmin/netadmin subnet  
-([OCNSP-RANT-004](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-004)) Test for the presence and configuration of one or more DMZ  
-([OCNSP-RANT-005](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-005)) Test for private/public Wifi segmentation with the main network  
-([OCNSP-RANT-006](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-006)) Test for the presence and configuration of VoIP networks  
-([OCNSP-RANT-007](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-007)) Test for SCADA/ICS segmentation with the main network     
+([OCNSP-NETW-001](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-001)) Test known vulnerabilties due to outdated firmware  
+([OCNSP-NETW-002](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-002)) Test for default or predictable credentials  
+([OCNSP-NETW-003](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-003)) Test for high availability mechanisms  
+([OCNSP-NETW-004](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-004)) Test of low layer protocols protection  
+([OCNSP-NETW-005](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-005)) Test for printers hardening  
+([OCNSP-NETW-006](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-006)) Test for presence of network segmentation  
+([OCNSP-NETW-007](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-007)) Test access control between the segments of the network  
+([OCNSP-NETW-008](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-008)) Test for the presence and configuration of a dedicated sysadmin/netadmin subnet  
+([OCNSP-NETW-009](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-009)) Test for the presence and configuration of one or more DMZ  
+([OCNSP-NETW-010](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-010)) Test for private/public Wifi segmentation with the main network  
+([OCNSP-NETW-011](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-011)) Test for the presence and configuration of VoIP networks  
+([OCNSP-NETW-012](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-012)) Test for SCADA/ICS segmentation with the main network     
 
 ## Host security
 ([OCNSP-HOST-001](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-001)) Review end point support encryption  
