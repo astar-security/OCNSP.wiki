@@ -76,7 +76,7 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-APSC-017](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-017)) Test for thick clients
 
 ## Data security 
-([OCNSP-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-001)) Test for anonymous share access  
-([OCNSP-PERM-002](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-002)) Ask if sensitive data are stored in Cloud  
-([OCNSP-PERM-003](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-003)) Test for overprivileged user on workstations  
-([OCNSP-PERM-004](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-004)) Test users' privilege over sensitive shared folders  
+([OCNSP-DTSC-001](https://github.com/astar-security/cheat/wiki/OCNSP-DTSC-001)) Test for anonymous share access  
+([OCNSP-DTSC-002](https://github.com/astar-security/cheat/wiki/OCNSP-DTSC-002)) Ask if sensitive data are stored in Cloud  
+([OCNSP-DTSC-003](https://github.com/astar-security/cheat/wiki/OCNSP-DTSC-003)) Test for overprivileged user on workstations  
+([OCNSP-DTSC-004](https://github.com/astar-security/cheat/wiki/OCNSP-DTSC-004)) Test users' privilege over sensitive shared folders  
