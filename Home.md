@@ -48,13 +48,13 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-RANT-007](https://github.com/astar-security/cheat/wiki/OCNSP-RANT-007)) Test for SCADA/ICS segmentation with the main network     
 
 ## Host security
-([OCNSP-MHHS-001](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-001)) Review end point support encryption  
-([OCNSP-MHHS-002](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-002)) Test for BIOS/UEFI modification  
-([OCNSP-MHHS-003](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-003)) Test for local Administrator reuse  
-([OCNSP-MHHS-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-004)) Test for VoIP end points phones  
-([OCNSP-MHHS-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-005)) Test for OS hardening  
-([OCNSP-MHHS-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-006)) Test known vulnerabilities due to outdated OS  
-([OCNSP-MHHS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-007)) Test for default or predictable credentials  
+([OCNSP-HOST-001](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-001)) Review end point support encryption  
+([OCNSP-HOST-002](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-002)) Test for BIOS/UEFI modification  
+([OCNSP-HOST-003](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-003)) Test for local Administrator reuse  
+([OCNSP-HOST-004](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-004)) Test for VoIP end points phones  
+([OCNSP-HOST-005](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-005)) Test for OS hardening  
+([OCNSP-HOST-006](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-006)) Test known vulnerabilities due to outdated OS  
+([OCNSP-HOST-007](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-007)) Test for default or predictable credentials  
 
 ## Applications security
 ([OCNSP-APSC-001](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-001)) Check the unicity of service per server  
