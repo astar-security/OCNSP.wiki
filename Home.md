@@ -57,23 +57,23 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-MHHS-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHHS-007)) Test for default or predictable credentials  
 
 ## Applications security
-([OCNSP-APSC-001](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-001)) Check the unicity of service per server  
-([OCNSP-APSC-002](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-002)) Check for superfluous programs or services on workstations  
-([OCNSP-APSC-003](https://github.com/astar-security/cheat/wiki/OCNSP-RMAS-003)) Check for superfluous programs or services on servers  
-([OCNSP-APSC-004](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-001)) Look for services based on weak protocols  
-([OCNSP-APSC-005](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-002)) Look for encrypted protocol security  
-([OCNSP-APSC-006](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-003)) Apply OWASP against Web applications  
-([OCNSP-APSC-007](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-004)) Test the Active Directory hardening  
-([OCNSP-APSC-008](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-005)) Test the Databases hardening  
-([OCNSP-APSC-009](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-006)) Test the Backup server hardening  
-([OCNSP-APSC-010](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-007)) Test the Virtual Manager hardening  
-([OCNSP-APSC-011](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-008)) Test the VoIP server hardening  
-([OCNSP-APSC-012](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-009)) Test known vulnerabilties due to outdated technologies  
-([OCNSP-APSC-013](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-010)) Test industrial IT control system (SCADA)  
-([OCNSP-APSC-014](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-011)) Test for e-mail server hardening  
-([OCNSP-APSC-015](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-012)) Test for DNS server hardening  
-([OCNSP-APSC-016](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-013)) Test for default or predictable credentials  
-([OCNSP-APSC-017](https://github.com/astar-security/cheat/wiki/OCNSP-MHAS-014)) Test for thick clients
+([OCNSP-APSC-001](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-001)) Check the unicity of service per server  
+([OCNSP-APSC-002](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-002)) Check for superfluous programs or services on workstations  
+([OCNSP-APSC-003](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-003)) Check for superfluous programs or services on servers  
+([OCNSP-APSC-004](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-004)) Look for services based on weak protocols  
+([OCNSP-APSC-005](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-005)) Look for encrypted protocol security  
+([OCNSP-APSC-006](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-006)) Apply OWASP against Web applications  
+([OCNSP-APSC-007](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-007)) Test the Active Directory hardening  
+([OCNSP-APSC-008](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-008)) Test the Databases hardening  
+([OCNSP-APSC-009](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-009)) Test the Backup server hardening  
+([OCNSP-APSC-010](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-010)) Test the Virtual Manager hardening  
+([OCNSP-APSC-011](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-011)) Test the VoIP server hardening  
+([OCNSP-APSC-012](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-012)) Test known vulnerabilties due to outdated technologies  
+([OCNSP-APSC-013](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-013)) Test industrial IT control system (SCADA)  
+([OCNSP-APSC-014](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-014)) Test for e-mail server hardening  
+([OCNSP-APSC-015](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-015)) Test for DNS server hardening  
+([OCNSP-APSC-016](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-016)) Test for default or predictable credentials  
+([OCNSP-APSC-017](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-017)) Test for thick clients
 
 ## Data security 
 ([OCNSP-PERM-001](https://github.com/astar-security/cheat/wiki/OCNSP-PERM-001)) Test for anonymous share access  
