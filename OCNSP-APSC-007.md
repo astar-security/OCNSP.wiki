@@ -126,6 +126,23 @@ btaimport -C ::mabase <PATH_TO_NTDS>
 ```
 
 ## Loot and pivoting
+### Remote command execution
+* WMI
+```
+Wmic /node:COMPUTER/user:DOMAIN\USER /password:PASSWORD process call create “COMMAND“
+```
+* PowerShell (WMI)
+```
+Invoke-WMIMethod -Class Win32_Process -Name Create –ArgumentList $COMMAND –ComputerName $COMPUTER -Credential $CRED
+```
+* WinRM
+```
+winrs –r:COMPUTER COMMAND
+```
+* PowerShell Remoting
+```Invoke-Command –computername $COMPUTER -command { $COMMAND}
+New-PSSession -Name PSCOMPUTER –ComputerName $COMPUTER; Enter-PSSession -Name PSCOMPUTER
+```
 ### Localize weak point in the configuration
 The tool `bloodhound` allows to quickly discover weak point in the active directory infrastructure. Given the domain configuration with the active session, it can find the hosts where interesting users are currently logged (like service account). By compromising these hosts (using known vulnerability, local admin access or privilege escalation), it can be possible to extract passwords of privileged users and get, at the end, a domain admin right.  
 
