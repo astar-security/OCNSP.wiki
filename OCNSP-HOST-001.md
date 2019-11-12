@@ -1,4 +1,4 @@
-# Review end point support encryption
+# Review end point encryption
 
 Assert that end point supports are well encrypted.  
 
