@@ -5,7 +5,7 @@ Depending on the maturity of the information security processes, the monitored p
 ## Baseline
 At least, 3 events should raise a security alert to the administrators : 
 * Multiple failed login attempts against corporate account(s)
-* Every hit on a "DENY" rule of the firewall
+* Every hit on a "DENY" rule of the firewall from the internal network
 * Every alert of the Antivirus endpoint agent
 
 A minimal threshold can be set to avoid email flooding (5 hits are a quite realistic value).  
