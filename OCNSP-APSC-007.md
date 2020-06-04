@@ -3,6 +3,9 @@ Complete state of the art:
 https://github.com/infosecn1nja/AD-Attack-Defense  
 https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Active%20Directory%20Attack.md  
 
+The ANSSI guide:  
+https://www.cert.ssi.gouv.fr/uploads/guide-ad.html
+
 ## Scope
 Checks include:
 * Password policy
