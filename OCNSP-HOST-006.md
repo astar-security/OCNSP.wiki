@@ -64,3 +64,17 @@ https://vulners.com/api/v3/search/lucene?query=type:ubuntu%20AND%20cvelist:%22CV
 #Find the exploit available for a given CVE:
 https://vulners.com/api/v3/search/lucene?query=cvelist:%22CVE-2016-1551%22%20AND%20bulletinFamily:exploit&size=10
 ```
+
+[Vulmon](https://github.com/vulmon/Vulmap) permits similar use cases.
+
+[Windows Exploit Suggester](https://github.com/bitsadmin/wesng) can be launched on a target to find available exploits.
+
+### Common powerful exploits
+- Zerologon
+- Bluekeep
+- SMBGhost
+- EternalRomance
+- NetAPI
+- F5 Big-IP : https://github.com/yasserjanah/CVE-2020-5902
+- IBM WebSphere: https://www.zerodayinitiative.com/blog/2020/7/20/abusing-java-remote-protocols-in-ibm-websphere
+- SharePoint : https://www.zerodayinitiative.com/blog/2020/6/16/cve-2020-1181-sharepoint-remote-code-execution-through-web-parts
