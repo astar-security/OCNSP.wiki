@@ -70,6 +70,7 @@ https://vulners.com/api/v3/search/lucene?query=cvelist:%22CVE-2016-1551%22%20AND
 [Windows Exploit Suggester](https://github.com/bitsadmin/wesng) can be launched on a target to find available exploits.
 
 ### Common powerful exploits
+- Bad Neighbor
 - Zerologon
 - Bluekeep
 - SMBGhost
