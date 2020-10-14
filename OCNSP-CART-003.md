@@ -15,7 +15,6 @@
 - Contribution needed
 ```
 
-
 ## Criticality
 ```diff
 - Contribution needed
