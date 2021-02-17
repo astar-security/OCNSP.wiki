@@ -29,9 +29,6 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-PHYS-005](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-005)) Test network access through outdoor equipment  
 ([OCNSP-PHYS-006](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-006)) Test WiFi security  
 ([OCNSP-PHYS-007](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-007)) Test Network Access Control mechanisms  
-([OCNSP-PHYS-008](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-008)) Test for interconnection security with Internet  
-([OCNSP-PHYS-009](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-009)) Test for interconnection security with remote agencies    
-([OCNSP-PHYS-010](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-010)) Test for interconnection security with partner networks  
 
 ## Network security
 ([OCNSP-NETW-001](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-001)) Test known vulnerabilities due to outdated firmware  
@@ -46,6 +43,9 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-NETW-010](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-010)) Test for private/public Wifi segmentation with the main network  
 ([OCNSP-NETW-011](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-011)) Test for the presence and configuration of VoIP networks  
 ([OCNSP-NETW-012](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-012)) Test for SCADA/ICS segmentation with the main network     
+([OCNSP-NETW-013](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-013)) Test for interconnection security with Internet  
+([OCNSP-NETW-014](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-014)) Test for interconnection security with remote agencies    
+([OCNSP-NETW-015](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-015)) Test for interconnection security with partner networks  
 
 ## Host security
 ([OCNSP-HOST-001](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-001)) Review end point encryption  
