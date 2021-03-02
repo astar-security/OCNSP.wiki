@@ -9,9 +9,9 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-CART-003](https://github.com/astar-security/cheat/wiki/OCNSP-CART-003)) Audit users' cartography  
 
 ## Anticipation: Policies & Procedures 
-([OCNSP-ANPP-001](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-001)) Audit update policy  
-([OCNSP-ANPP-002](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-002)) Audit acceptance policy  
-([OCNSP-ANPP-003](https://github.com/astar-security/cheat/wiki/OCNSP-PPAW-003)) Audit configuration review policy  
+([OCNSP-ANPP-001](https://github.com/astar-security/cheat/wiki/OCNSP-ANPP-001)) Audit update policy  
+([OCNSP-ANPP-002](https://github.com/astar-security/cheat/wiki/OCNSP-ANPP-002)) Audit acceptance policy  
+([OCNSP-ANPP-003](https://github.com/astar-security/cheat/wiki/OCNSP-ANPP-003)) Audit configuration review policy  
 
 ## Physical protection
 ([OCNSP-PHYS-001](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-001)) Review physical entrances of the buildings  
