@@ -1,4 +1,4 @@
-# Open Corporate Network Security Project (OCNSP) Testing Guide v0.3
+# Open Corporate Network Security Project (OCNSP) Testing Guide v0.4
 
 ### Defense in Depth approach
 The security concept called _defense in depth_ postulates that each abstraction layer of the information system (from human to RJ45) must have its own security measures since none of them, alone, is infallible
@@ -82,6 +82,6 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-AWRN-005](https://github.com/astar-security/cheat/wiki/OCNSP-AWRN-005)) Test for users'passwords resistance to bruteforce 
 
 ## Reaction capabilities
-([OCNSP-REAC-001](https://github.com/astar-security/cheat/wiki/OCNSP-REAC-001)) Audit detection capabilities 
-([OCNSP-REAC-002](https://github.com/astar-security/cheat/wiki/OCNSP-REAC-002)) Audit incident response capabilities
-([OCNSP-REAC-003](https://github.com/astar-security/cheat/wiki/OCNSP-REAC-003)) Audit recovery capabilities (backup)
+([OCNSP-REAC-001](https://github.com/astar-security/cheat/wiki/OCNSP-REAC-001)) Audit detection capabilities  
+([OCNSP-REAC-002](https://github.com/astar-security/cheat/wiki/OCNSP-REAC-002)) Audit incident response capabilities  
+([OCNSP-REAC-003](https://github.com/astar-security/cheat/wiki/OCNSP-REAC-003)) Audit recovery capabilities (backup)  
