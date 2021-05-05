@@ -11,6 +11,6 @@ dig @<SERVERIP> axfr <DNS_NAME>
 Check if the DNS servers allow DNS unsecure update:  
 From Windows Server:
 ```
-Dnscmd <DNS_SERVER> /ZoneInfo <DNS_NAME> AllowUpdate
+dnscmd.exe <DNS_SERVER> /ZoneInfo <DNS_NAME> AllowUpdate
 ```
 ## Loot and discovery
