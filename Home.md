@@ -47,6 +47,7 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-HOST-005](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-005)) Test for OS hardening  
 ([OCNSP-HOST-006](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-006)) Test known vulnerabilities due to outdated OS  
 ([OCNSP-HOST-007](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-007)) Test for default or predictable credentials  
+([OCNSP-HOST-008](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-008)) Test exploit against Public-Facing equipment  
 
 ## Applications security
 ([OCNSP-APSC-001](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-001)) Check the unicity of service per server  
