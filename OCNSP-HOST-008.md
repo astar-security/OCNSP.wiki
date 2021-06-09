@@ -3,7 +3,7 @@
 Check the vulnerabilities already exploted in the wild.
 
 ## Citrix
-* CVE-2019-19781 for Citrix
+* Citrix CVE-2019-19781
 
 ## VPN/UTM/ROUTER
 * Pulse Secure VPNs CVE-2019-11510, CVE-2021-22893
