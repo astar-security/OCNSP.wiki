@@ -7,6 +7,8 @@
 
 ## Assessment
 
+https://endoflife.date/
+
 ### OS familiy
 OS family can be fingerprinted based on the TCP/IP stack implementation.  
 The following observation are commonly true:  
