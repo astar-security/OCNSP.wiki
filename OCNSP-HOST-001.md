@@ -21,6 +21,11 @@ In modern distributions, the OS is not actually closed at shutdown and the hard 
 ```diff
 - Contribution needed
 ```
+Wide verification can be made over a domain using Pingcastle : 
+``` 
+.\PingCastle.exe --user <USER> --password '<PASSWORD>' --server <DC_IP> --scanner laps_bitlocker
+```
+
 ### Mac OS
 ```diff
 - Contribution needed
