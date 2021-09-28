@@ -1,6 +1,6 @@
 # Test exploit against Public-Facing equipment 
 
-Check the vulnerabilities already exploted in the wild.
+Check the vulnerabilities already exploited in the wild.
 
 ## Citrix
 * Citrix CVE-2019-19781
@@ -8,6 +8,7 @@ Check the vulnerabilities already exploted in the wild.
 ## VPN/UTM/ROUTER
 * Pulse Secure VPNs CVE-2019-11510, CVE-2021-22893
 * FortiGate VPNs CVE-2018-13379
+* Fortinet CVE-2019-5591 CVE-2020-12812
 * SonicWall CVE-2021-20016
 * Cisco CVE-2017-3881, CVE-2018-0101, CVE-2018-0171, CVE-2019-1653, CVE-2020-3452
 * Palo Alto CVE-2020-2021
@@ -31,9 +32,16 @@ Check the vulnerabilities already exploted in the wild.
 ## Load Balancer
 * F5 Big-IP CVE-2020-5902, CVE-2021-22986
 
+## MDM
+* MobileIron CVE 2020-15505
+
 ## Virtualization
 * VMware Workspace ONE Access CVE-2020-4006
 * vCenter/vSphere CVE-2021-21972, CVE-2021-21985
+
+## Remote Desktop like
+* SMB CVE-2020-0796
+* RDP/RDS CVE-2019-0708, CVE-2019-1181, CVE-2019-1182, CVE-2019-1222, CVE-2019-1226, CVE-2020-0609, CVE-2020-0610
 
 ## MISC
 * CVE-2020-10189 against Zoho ManageEngine Desktop Central
@@ -41,15 +49,18 @@ Check the vulnerabilities already exploted in the wild.
 * CVE-2017-3066 Adobe ColdFusion
 * Microsoft Office vulnerabilities CVE-2009-3129, CVE-2012-0158, CVE-2012-1856, CVE-2013-3906, CVE-2014-1761, CVE-2014-4114, CVE-2014-6352, CVE-2015-1641, CVE-2017-0199, CVE-2017-8570, CVE-2017-11774, CVE-2017-11882, CVE-2018-0798, CVE-2018-0802
 * Adobe Reader and Flash CVE-2009-4324, CVE-2009-0927, CVE-2011-0609, CVE-2011-0611, CVE-2015-5119, CVE-2015-8651, CVE-2016-4117, CVE-2018-4878, CVE-2021-28550
-* Windows CVE-2014-4076, CVE-2015-1701, CVE-2015-2387, CVE-2016-0051, CVE-2016-0167, CVE-2016-7255, CVE-2017-0213, CVE-2017-0263, CVE-2017-0005, CVE-2020-1020, CVE-2020-0601, CVE-2020-0938, CVE-2021-31166
+* Windows CVE-2014-4076, CVE-2015-1701, CVE-2015-2387, CVE-2016-0051, CVE-2016-0167, CVE-2016-7255, CVE-2017-0213, CVE-2017-0263, CVE-2017-0005, CVE-2020-1020, CVE-2020-0601, CVE-2020-0787, CVE-2020-0938, CVE-2021-31166
 * Winrar CVE-2018-20250
 * Confluence CVE-2019-3396
+* Atlassian Crowd CVE-2019-11580
 * Internet Explorer CVE-2018-8174, CVE-2020-0674
 * .NET CVE-2017-8759
 * Domain controler CVE-2014-6324, CVE-2019-0725, CVE-2020-1472
 * Microsoft SharePoint CVE-2019-0604
-* SMB CVE-2020-0796
-* RDP/RDS CVE-2019-0708, CVE-2019-1181, CVE-2019-1182, CVE-2019-1222, CVE-2019-1226, CVE-2020-0609, CVE-2020-0610
 
 
-source: https://attack.mitre.org/versions/v9/techniques/T1190/
+
+source: 
+
+- https://attack.mitre.org/versions/v9/techniques/T1190/
+- https://us-cert.cisa.gov/ncas/alerts/aa21-209a
