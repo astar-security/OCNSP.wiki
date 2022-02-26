@@ -21,7 +21,7 @@ SSL/TLS self-signed certificates can also help to recognize appliance like Cisco
 
 ### Linux/BSD family
 OS can also be fingerprinted according to the exposed services when they are packaged.  
-The websites pkgs.org allows to know the version of each package for Linux distribution.  
+The websites [pkgs.org](https://pkgs.org) allows to know the version of each package for Linux distribution.  
 Some examples:
 * Debian 7: httpd 2.2.22, OpenSSH 6.6p1, Tomcat 6.0.45/7.0.28/7.0.56/
 * Debian 8: httpd 2.4.10, OpenSSH 6.7p1, Tomcat 7.0.56/8.0.14
