@@ -7,7 +7,7 @@ Check the vulnerabilities already exploited in the wild : [CISA list](https://ww
 
 ## VPN/UTM/ROUTER
 * Pulse Secure VPNs CVE-2019-11510, CVE-2021-22893
-* FortiGate VPNs CVE-2018-13379
+* FortiGate VPNs CVE-2018-13379, CVE-2018-13374
 * Fortinet CVE-2019-5591 CVE-2020-12812
 * SonicWall CVE-2021-20016
 * Cisco CVE-2017-3881, CVE-2018-0101, CVE-2018-0171, CVE-2019-1653, CVE-2020-3452
@@ -37,7 +37,7 @@ Check the vulnerabilities already exploited in the wild : [CISA list](https://ww
 
 ## Virtualization
 * VMware Workspace ONE Access CVE-2020-4006
-* vCenter/vSphere CVE-2021-21972, CVE-2021-21985
+* vCenter/vSphere CVE-2021-21972, CVE-2021-21985, CVE-2021-22005
 
 ## Remote Desktop like
 * SMB CVE-2020-0796
