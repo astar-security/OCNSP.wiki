@@ -24,7 +24,7 @@ OS can also be fingerprinted according to the exposed services when they are pac
 The websites [pkgs.org](https://pkgs.org) allows to know the version of each package for Linux distribution.  
 Some examples:
 * Debian 7: httpd 2.2.22, OpenSSH 6.6p1, Tomcat 6.0.45/7.0.28/7.0.56/
-* Debian 8: httpd 2.4.10, OpenSSH 6.7p1, Tomcat 7.0.56/8.0.14
+* Debian 8: httpd 2.4.10, OpenSSH 6.7p1, Tomcat 7.0.56/8.0.14, MySQL 5.7.30
 * Debian 9: httpd 2.4.25, OpenSSH 7.4p1, Tomcat 8.5.14
 * Debian 10: httpd 2.4.38, OpenSSH 7.9p1, Tomcat 9.0.16
 * Ubuntu 12.04: httpd 2.2.22, OpenSSH 5.9p1,, Tomcat 6.0.35/7.0.26
