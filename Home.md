@@ -24,8 +24,6 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-PHYS-007](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-007)) Test Network Access Control mechanisms  
 
 ## Network security
-![the_topic_of_network_in_cybersecurity](https://github.com/astar-security/OCNSP/assets/42293505/8f2ef4e7-bf3c-4fe9-8466-5b7f75e0549a)
-
 ([OCNSP-NETW-001](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-001)) Test known vulnerabilities due to outdated firmware  
 ([OCNSP-NETW-002](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-002)) Test for default or predictable credentials  
 ([OCNSP-NETW-003](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-003)) Test for high availability mechanisms  
