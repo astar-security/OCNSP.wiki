@@ -42,7 +42,9 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-NETW-014](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-014)) Test for interconnection security with remote agencies    
 ([OCNSP-NETW-015](https://github.com/astar-security/cheat/wiki/OCNSP-NETW-015)) Test for interconnection security with partner networks  
 
-## Host security
+## Protocols
+
+## Infrastructure
 ([OCNSP-HOST-001](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-001)) Review end point encryption  
 ([OCNSP-HOST-002](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-002)) Test for BIOS/UEFI modification  
 ([OCNSP-HOST-003](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-003)) Test for local Administrator reuse  
@@ -52,7 +54,9 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-HOST-007](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-007)) Test for default or predictable credentials  
 ([OCNSP-HOST-008](https://github.com/astar-security/cheat/wiki/OCNSP-HOST-008)) Test exploit against Public-Facing equipment  
 
-## Applications security
+## Operational Technologies (OT)
+
+## Applications
 ([OCNSP-APSC-001](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-001)) Check the unicity of service per server  
 ([OCNSP-APSC-002](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-002)) Check for superfluous programs or services on workstations  
 ([OCNSP-APSC-003](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-003)) Check for superfluous programs or services on servers  
@@ -78,6 +82,10 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-DATA-004](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-004)) Test users' privilege over sensitive shared folders  
 ([OCNSP-DATA-005](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-005)) Look for sensitive data in common shares  
 ([OCNSP-DATA-006](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-006)) Test presence of production data in testing environments 
+
+## Access
+
+## Workstations
 
 ## Staff awareness   
 ([OCNSP-AWRN-001](https://github.com/astar-security/cheat/wiki/OCNSP-AWRN-001)) Test for user vigilance over physical entrances  
