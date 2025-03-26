@@ -2,7 +2,6 @@
 
 ### Defense in Depth approach
 The security concept called _defense in depth_ postulates that each abstraction layer of the information system (from human to RJ45) must have its own security measures since none of them, alone, is infallible.
-![all_the_layers_of_cybersecurity_from_premise_to_human](https://github.com/astar-security/OCNSP/assets/42293505/d4108de6-c427-402d-b11a-c0af3bffb39e)
 
 ## Knowledge: Cartography of the information system
 
