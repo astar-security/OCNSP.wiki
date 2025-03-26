@@ -65,7 +65,7 @@ TODO
 ## Applications
 
 ([OCNSP-APSC-001](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-001)) Check for superfluous programs or services on servers  
-([OCNSP-APSC-002](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-002)) Test for known vulnerabilities due to outdated technologies 
+([OCNSP-APSC-002](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-002)) Test for known vulnerabilities due to outdated technologies  
 ([OCNSP-APSC-003](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-003)) Apply OWASP against Web applications  
 ([OCNSP-APSC-004](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-004)) Test for default or predictable credentials  
 ([OCNSP-APSC-005](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-005)) Test for Databases misconfiguration  
