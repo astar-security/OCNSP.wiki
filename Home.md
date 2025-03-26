@@ -9,14 +9,9 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-CART-002](https://github.com/astar-security/cheat/wiki/OCNSP-CART-002)) Audit machines' cartography   
 ([OCNSP-CART-003](https://github.com/astar-security/cheat/wiki/OCNSP-CART-003)) Audit users' cartography  
 
-## Anticipation: Policies & Procedures 
-([OCNSP-ANPP-001](https://github.com/astar-security/cheat/wiki/OCNSP-ANPP-001)) Audit update policy  
-([OCNSP-ANPP-002](https://github.com/astar-security/cheat/wiki/OCNSP-ANPP-002)) Audit acceptance policy  
-([OCNSP-ANPP-003](https://github.com/astar-security/cheat/wiki/OCNSP-ANPP-003)) Audit configuration review policy  
-
 ## Physical protection
 ([OCNSP-PHYS-001](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-001)) Review physical entrances of the buildings  
-([OCNSP-PHYS-002](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-002)) Enumerate physical access of Layer 1  
+([OCNSP-PHYS-002](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-002)) Enumerate physical access to Layer 1  
 ([OCNSP-PHYS-003](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-003)) Test access to server room and patch bay  
 ([OCNSP-PHYS-004](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-004)) Test access to sensitive assets  
 ([OCNSP-PHYS-005](https://github.com/astar-security/cheat/wiki/OCNSP-PHYS-005)) Test network access through outdoor equipment  
@@ -80,10 +75,6 @@ The security concept called _defense in depth_ postulates that each abstraction 
 ([OCNSP-DATA-004](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-004)) Test users' privilege over sensitive shared folders  
 ([OCNSP-DATA-005](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-005)) Look for sensitive data in common shares  
 ([OCNSP-DATA-006](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-006)) Test presence of production data in testing environments 
-
-## Access
-
-## Workstations
 
 ## Staff awareness   
 ([OCNSP-AWRN-001](https://github.com/astar-security/cheat/wiki/OCNSP-AWRN-001)) Test for user vigilance over physical entrances  
