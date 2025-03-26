@@ -71,7 +71,7 @@ TODO
 ([OCNSP-APSC-005](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-005)) Test for Databases misconfiguration  
 ([OCNSP-APSC-006](https://github.com/astar-security/cheat/wiki/OCNSP-APSC-007)) Test for docker misconfiguration  
 
-## Data security 
+## Data 
 
 ([OCNSP-DATA-001](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-001)) Test for anonymous share access  
 ([OCNSP-DATA-002](https://github.com/astar-security/cheat/wiki/OCNSP-DATA-002)) Enumerate sensitive data storage locations  
